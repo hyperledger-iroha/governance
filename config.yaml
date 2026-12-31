@@ -4,37 +4,32 @@ teams:
       - ryjones
     members:
       - hyperledger-bot
-  - name: staff
-    maintainers:
-      - ryjones
-    members:
-      - thelinuxfoundation
   - name: iroha-admin
     maintainers:
       - Cre-eD
     members:
       - BAStos525
-      - RamilMus
       - dmitrivenger
-      - safinsaf
       - Mingela
+      - RamilMus
+      - safinsaf
       - sorabot
   - name: iroha-contributors
     maintainers:
       - sorabot
     members:
-      - troferoller
-      - VladislavPopovSR
       - "0x009922"
-      - DCNick3
-      - Mingela
-      - dmitrivenger
       - aoyako
+      - DCNick3
+      - dima74
+      - dmitrivenger
+      - Mingela
       - mversic
       - s8sato
       - safinsaf
       - takemiyamakoto
-      - dima74
+      - troferoller
+      - VladislavPopovSR
   - name: iroha-ios
     maintainers:
       - sorabot
@@ -45,29 +40,28 @@ teams:
       - Mingela
       - mversic
     members:
-      - DCNick3
       - adaagava
+      - alexstroke1
       - arndey
+      - DCNick3
       - dima74
       - gv-timur
-      - timofeevmd
       - s8sato
-      - alexstroke1
+      - timofeevmd
   - name: iroha-java-admin
     maintainers:
-      - mversic
       - Mingela
+      - mversic
   - name: iroha-javascript
     maintainers:
       - Cre-eD
       - Mingela
     members:
       - "0x009922"
-      - BAStos525
-      - DCNick3
-      - WRRicht3r
       - alexstroke1
+      - BAStos525
       - baziorek
+      - DCNick3
       - dima74
       - dmitrivenger
       - mversic
@@ -75,56 +69,86 @@ teams:
       - s8sato
       - sorabot
       - timofeevmd
+      - WRRicht3r
   - name: iroha-maintainers
     maintainers:
       - Cre-eD
-      - Mingela
       - dmitrivenger
+      - Mingela
     members:
-      - nvzhu
-      - SDILogin
-      - troferoller
-      - VladislavPopovSR
+      - adaagava
       - alexstroke1
       - BAStos525
-      - adaagava
       - baziorek
+      - nvzhu
+      - SDILogin
       - timofeevmd
+      - troferoller
+      - VladislavPopovSR
   - name: iroha-python
     maintainers:
       - Cre-eD
     members:
-      - DCNick3
-      - takemiyamakoto
       - adaagava
-      - baziorek
-      - dima74
-      - s8sato
-      - timofeevmd
-      - Mingela
       - alexstroke1
+      - baziorek
+      - DCNick3
+      - dima74
+      - Mingela
+      - s8sato
+      - takemiyamakoto
+      - timofeevmd
   - name: iroha-rfc-maintainers
     maintainers:
-      - mversic
-      - Mingela
       - dmitrivenger
+      - Mingela
+      - mversic
     members:
       - "0x009922"
       - alexstroke1
       - DCNick3
-      - WRRicht3r
       - dima74
       - outoftardis
+      - WRRicht3r
+  - name: staff
+    maintainers:
+      - ryjones
+    members:
+      - thelinuxfoundation
 repositories:
   - name: .github
     teams:
       iroha-contributors: maintain
       staff: maintain
     visibility: public
+  - name: const-str
+    teams:
+      bots: maintain
+      iroha-admin: admin
+      iroha-maintainers: write
+    visibility: public
+  - name: const-vec
+    teams:
+      bots: maintain
+      iroha-admin: admin
+      iroha-maintainers: write
+    visibility: public
   - name: governance
     teams:
       staff: maintain
     visibility: public
+  - name: hub-chain-poc
+    teams:
+      bots: maintain
+      iroha-admin: admin
+      iroha-contributors: maintain
+      iroha-ios: maintain
+      iroha-java: maintain
+      iroha-java-admin: maintain
+      iroha-javascript: maintain
+      iroha-maintainers: maintain
+      iroha-python: maintain
+      iroha-rfc-maintainers: maintain
   - name: iroha
     teams:
       bots: maintain
@@ -137,6 +161,30 @@ repositories:
       iroha-maintainers: maintain
       iroha-python: maintain
       iroha-rfc-maintainers: maintain
+    visibility: public
+  - name: iroha-2-examples
+    teams:
+      bots: maintain
+      iroha-admin: maintain
+      iroha-maintainers: maintain
+    visibility: public
+  - name: iroha-config-base
+    teams:
+      bots: maintain
+      iroha-admin: admin
+      iroha-maintainers: write
+    visibility: public
+  - name: iroha-crypto
+    teams:
+      bots: maintain
+      iroha-admin: admin
+      iroha-maintainers: write
+    visibility: public
+  - name: iroha-deploy
+    teams:
+      bots: maintain
+      iroha-admin: admin
+      iroha-maintainers: write
     visibility: public
   - name: iroha-docs
     teams:
@@ -151,23 +199,17 @@ repositories:
       iroha-python: write
       iroha-rfc-maintainers: write
     visibility: public
-  - name: iroha-2-examples
-    teams:
-      bots: maintain
-      iroha-admin: maintain
-      iroha-maintainers: maintain
-    visibility: public
-  - name: iroha-deploy
-    teams:
-      bots: maintain
-      iroha-admin: admin
-      iroha-maintainers: write
-    visibility: public
   - name: iroha-ed25519
     teams:
       bots: maintain
       iroha-admin: admin
       iroha-maintainers: read
+    visibility: public
+  - name: iroha-ffi
+    teams:
+      bots: maintain
+      iroha-admin: admin
+      iroha-maintainers: write
     visibility: public
   - name: iroha-ios
     teams:
@@ -210,51 +252,9 @@ repositories:
       iroha-maintainers: maintain
       iroha-rfc-maintainers: write
     visibility: public
-  - name: iroha-config-base
-    teams:
-      bots: maintain
-      iroha-admin: admin
-      iroha-maintainers: write
-    visibility: public
   - name: iroha-wasm-codec
     teams:
       bots: maintain
       iroha-admin: admin
       iroha-maintainers: write
     visibility: public
-  - name: iroha-ffi
-    teams:
-      bots: maintain
-      iroha-admin: admin
-      iroha-maintainers: write
-    visibility: public
-  - name: iroha-crypto
-    teams:
-      bots: maintain
-      iroha-admin: admin
-      iroha-maintainers: write
-    visibility: public
-  - name: const-str
-    teams:
-      bots: maintain
-      iroha-admin: admin
-      iroha-maintainers: write
-    visibility: public
-  - name: const-vec
-    teams:
-      bots: maintain
-      iroha-admin: admin
-      iroha-maintainers: write
-    visibility: public
-  - name: hub-chain-poc
-    teams:
-      bots: maintain
-      iroha-admin: admin
-      iroha-contributors: maintain
-      iroha-ios: maintain
-      iroha-java: maintain
-      iroha-java-admin: maintain
-      iroha-javascript: maintain
-      iroha-maintainers: maintain
-      iroha-python: maintain
-      iroha-rfc-maintainers: maintain
